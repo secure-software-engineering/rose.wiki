@@ -1,4 +1,4 @@
- * [MainPage Getting Started]
+ * [[MainPage Getting Started]]
  * [ChangeLogSoftware Software Changelog]
  * [Changelog Wiki Changelog]
  * ROSE User Manual
