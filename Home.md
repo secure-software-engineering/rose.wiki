@@ -30,7 +30,7 @@ The data collection code is designed to be adoptable to changes in Facebook's us
 The user interface code can be completely changed to fit other purposes, e.g., privacy wizards or monitors, or prototypes of newly developed privacy features.
 
 ## Wiki Structure
-This Wiki has tree major topics:
+This Wiki has three major topics:
 
 ROSE user manual describes to study participants how ROSE works
 ROSE researchers manual contains the information necessary to use ROSE in empirical field studies
